@@ -1,0 +1,5 @@
+{
+  "name": "TestMind AI",
+  "description": "Autonomous AI Testing Platform. Smart test generation, bug tracking, UAT management, and release readiness.",
+  "requestFramePermissions": []
+}
